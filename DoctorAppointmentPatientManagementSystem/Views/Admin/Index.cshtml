@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Admin";
+}
+
+<h1>Admin Dashboard</h1>
+
+<div class="card mt-3" style="width: 400px;">
+    <div class="card-body">
+        <h4 class="card-title">Welcome, @Context.Session.GetString("Name")</h4>
+        <p class="card-text">Role: @Context.Session.GetString("Role")</p>
+    </div>
+</div>

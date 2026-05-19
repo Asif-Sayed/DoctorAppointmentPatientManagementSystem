@@ -1,0 +1,425 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\mapperconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\mapperconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\services\\reportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\services\\prescriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\services\\prescriptionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\services\\appointmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\dtos\\patientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\patientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\dtos\\dashboardreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\dashboardreportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\dtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\doctordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\dtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\appointmentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\custom validation\\uniqueemailattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\custom validation\\uniqueemailattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\custom validation\\futuredateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\custom validation\\futuredateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\controllers\\doctorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\bll\\dtos\\admindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\admindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\controllers\\prescriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\controllers\\prescriptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\controllers\\reportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\controllers\\patientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\controllers\\appointmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\authfilter\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\authfilter\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\authfilter\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\authfilter\\patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\authfilter\\logged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\authfilter\\logged.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\views\\appointment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\views\\appointment\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|c:\\users\\lenovo\\source\\repos\\3tierarchitecture\\doctorappointmentpatientmanagementsystem\\views\\doctor\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1590AEFC-DE73-88F8-93D8-2C2A6C3F39E4}|DoctorAppointmentPatientManagementSystem\\DoctorAppointmentPatientManagementSystem.csproj|solutionrelative:doctorappointmentpatientmanagementsystem\\views\\doctor\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MapperConfig.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\MapperConfig.cs",
+              "RelativeDocumentMoniker": "BLL\\MapperConfig.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\MapperConfig.cs",
+              "RelativeToolTip": "BLL\\MapperConfig.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T05:12:23.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Services\\ReportService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\ReportService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Services\\ReportService.cs",
+              "RelativeToolTip": "BLL\\Services\\ReportService.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T05:12:16.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PrescriptionService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Services\\PrescriptionService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\PrescriptionService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Services\\PrescriptionService.cs",
+              "RelativeToolTip": "BLL\\Services\\PrescriptionService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T05:12:10.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppointmentService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Services\\AppointmentService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AppointmentService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Services\\AppointmentService.cs",
+              "RelativeToolTip": "BLL\\Services\\AppointmentService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T05:04:23.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\LoginDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\LoginDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\LoginDTO.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T05:11:57.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashboardReportDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\DashboardReportDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\DashboardReportDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\DashboardReportDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\DashboardReportDTO.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T05:11:53.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DoctorController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\DoctorController.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Controllers\\DoctorController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\DoctorController.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Controllers\\DoctorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:52:49.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AdminDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\AdminDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\AdminDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\AdminDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\AdminDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T03:56:14.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PatientDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\PatientDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\PatientDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\PatientDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\PatientDTO.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAA5wCYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T03:55:48.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DoctorDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\DoctorDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\DoctorDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\DoctorDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\DoctorDTO.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwB0AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T03:54:47.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppointmentDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\AppointmentDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\AppointmentDTO.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\DTOs\\AppointmentDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\AppointmentDTO.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBMAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T03:53:28.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UniqueEmailAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Custom Validation\\UniqueEmailAttribute.cs",
+              "RelativeDocumentMoniker": "BLL\\Custom Validation\\UniqueEmailAttribute.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Custom Validation\\UniqueEmailAttribute.cs",
+              "RelativeToolTip": "BLL\\Custom Validation\\UniqueEmailAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T03:52:12.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FutureDateAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Custom Validation\\FutureDateAttribute.cs",
+              "RelativeDocumentMoniker": "BLL\\Custom Validation\\FutureDateAttribute.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\BLL\\Custom Validation\\FutureDateAttribute.cs",
+              "RelativeToolTip": "BLL\\Custom Validation\\FutureDateAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T03:51:59.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\AuthFilter\\Patient.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\AuthFilter\\Patient.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\AuthFilter\\Patient.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\AuthFilter\\Patient.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T02:07:24.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\AuthFilter\\Admin.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\AuthFilter\\Admin.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\AuthFilter\\Admin.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\AuthFilter\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T02:03:24.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Logged.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\AuthFilter\\Logged.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\AuthFilter\\Logged.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\AuthFilter\\Logged.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\AuthFilter\\Logged.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T02:00:24.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReportController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\ReportController.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Controllers\\ReportController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\ReportController.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Controllers\\ReportController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T01:55:10.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PrescriptionController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\PrescriptionController.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Controllers\\PrescriptionController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\PrescriptionController.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Controllers\\PrescriptionController.cs",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAwwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T01:54:51.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PatientController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\PatientController.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Controllers\\PatientController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\PatientController.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Controllers\\PatientController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T01:54:38.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T01:54:10.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AppointmentController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\AppointmentController.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Controllers\\AppointmentController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\AppointmentController.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Controllers\\AppointmentController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T01:52:47.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T01:50:21.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AdminIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Views\\Doctor\\AdminIndex.cshtml",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Views\\Doctor\\AdminIndex.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Views\\Doctor\\AdminIndex.cshtml",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Views\\Doctor\\AdminIndex.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAADwv0QAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T01:18:36.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Views\\Appointment\\Index.cshtml",
+              "RelativeDocumentMoniker": "DoctorAppointmentPatientManagementSystem\\Views\\Appointment\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\3TierArchitecture\\DoctorAppointmentPatientManagementSystem\\Views\\Appointment\\Index.cshtml",
+              "RelativeToolTip": "DoctorAppointmentPatientManagementSystem\\Views\\Appointment\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T00:37:16.548Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

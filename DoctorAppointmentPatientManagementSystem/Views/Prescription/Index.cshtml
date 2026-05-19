@@ -1,0 +1,59 @@
+﻿@model IEnumerable<BLL.DTOs.PrescriptionDTO>
+
+@{
+    ViewData["Title"] = "Prescription List";
+}
+
+<h1>Prescription List</h1>
+
+@if (Context.Session.GetString("Role") == "Doctor")
+{
+    <p>
+        <a asp-action="Create" aso-action="Index" class="btn btn-primary">Create Prescription</a>
+    </p>
+}
+
+@if (Context.Session.GetString("Role") == "Doctor")
+{
+    <p>
+        <a asp-controller="Doctor" asp-action="Index" class="btn btn-secondary">Back to Doctor Page</a>
+    </p>
+}
+
+@if (TempData["Msg"] != null)
+{
+    <div class="alert @TempData["Class"]">
+        @TempData["Msg"]
+    </div>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>AppointmentId</th>
+            <th>MedicineDetails</th>
+            <th>Advice</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.AppointmentId</td>
+                <td>@item.MedicineDetails</td>
+                <td>@item.Advice</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a>
+
+                    @if (Context.Session.GetString("Role") == "Doctor")
+                    {
+                        <span>|</span>
+                        <a asp-action="Edit" asp-route-id="@item.Id">Edit</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

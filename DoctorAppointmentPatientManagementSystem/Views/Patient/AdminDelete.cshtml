@@ -1,0 +1,58 @@
+﻿@model BLL.DTOs.PatientDTO
+
+@{
+    ViewData["Title"] = "Admin Delete Patient";
+}
+
+<h1>Delete Patient</h1>
+
+<h3>Are you sure you want to delete this patient?</h3>
+
+<table class="table table-bordered">
+    <tr>
+        <th>Id</th>
+        <td>@Model.Id</td>
+    </tr>
+
+    <tr>
+        <th>Name</th>
+        <td>@Model.Name</td>
+    </tr>
+
+    <tr>
+        <th>Age</th>
+        <td>@Model.Age</td>
+    </tr>
+
+    <tr>
+        <th>Gender</th>
+        <td>@Model.Gender</td>
+    </tr>
+
+    <tr>
+        <th>Phone</th>
+        <td>@Model.Phone</td>
+    </tr>
+
+    <tr>
+        <th>Address</th>
+        <td>@Model.Address</td>
+    </tr>
+
+    <tr>
+        <th>BloodGroup</th>
+        <td>@Model.BloodGroup</td>
+    </tr>
+
+    <tr>
+        <th>Email</th>
+        <td>@Model.Email</td>
+    </tr>
+</table>
+
+<form asp-action="AdminDelete">
+    <input type="hidden" asp-for="Id" />
+
+    <input type="submit" name="Decision" value="Yes" class="btn btn-danger" />
+    <input type="submit" name="Decision" value="No" class="btn btn-secondary" />
+</form>

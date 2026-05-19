@@ -1,0 +1,68 @@
+﻿@model IEnumerable<BLL.DTOs.PatientDTO>
+
+@{
+    ViewData["Title"] = "Patient List";
+}
+
+<h1>Patient List</h1>
+
+@if (Context.Session.GetString("Role") == "Patient")
+{
+    <p>
+        <a asp-controller="Appointment" asp-action="Create">Book Appointment</a>
+    </p>
+}
+
+@if (Context.Session.GetString("Role") == "Admin" || Context.Session.GetString("Role") == "Patient")
+{
+    <p>
+        <a asp-action="Create">Create New</a>
+    </p>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Phone</th>
+            <th>Address</th>
+            <th>BloodGroup</th>
+            <th>Email</th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Age</td>
+                <td>@item.Gender</td>
+                <td>@item.Phone</td>
+                <td>@item.Address</td>
+                <td>@item.BloodGroup</td>
+                <td>@item.Email</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a>
+
+                    @if (Context.Session.GetString("Role") == "Patient")
+                    {
+                        <span>|</span>
+                        <a asp-action="Edit" asp-route-id="@item.Id">Edit</a>
+                        <span>|</span>
+                        <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                    }
+
+                    @if (Context.Session.GetString("Role") == "Admin")
+                    {
+                        <span>|</span>
+                        <a asp-action="AdminDelete" asp-route-id="@item.Id">Delete</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

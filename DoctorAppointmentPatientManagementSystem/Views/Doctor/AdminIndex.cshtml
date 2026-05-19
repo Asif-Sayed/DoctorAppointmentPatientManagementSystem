@@ -1,0 +1,69 @@
+﻿@model IEnumerable<BLL.DTOs.DoctorDTO>
+
+@{
+    ViewData["Title"] = "Doctor List";
+}
+
+<h1>Doctor List</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+
+<form asp-action="Index" method="get">
+    <select name="specialization" class="form-control">
+        <option value="">--Select Specialization--</option>
+
+        @foreach (var item in ViewBag.Specializations)
+        {
+            if (item == ViewBag.SelectedSpecialization)
+            {
+                <option value="@item" selected>@item</option>
+            }
+            else
+            {
+                <option value="@item">@item</option>
+            }
+        }
+    </select>
+
+    <br />
+
+    <input type="submit" value="Search" class="btn btn-primary" />
+    <a asp-action="Index" class="btn btn-secondary">Reset</a>
+</form>
+
+<br />
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Specialization</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>AvailableDays</th>
+            <th>ConsultationFee</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Specialization</td>
+                <td>@item.Phone</td>
+                <td>@item.Email</td>
+                <td>@item.AvailableDays</td>
+                <td>@item.ConsultationFee</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                    <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

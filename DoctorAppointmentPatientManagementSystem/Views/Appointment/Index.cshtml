@@ -1,0 +1,92 @@
+﻿@model IEnumerable<BLL.DTOs.AppointmentDTO>
+
+@{
+    ViewData["Title"] = "Appointment List";
+}
+
+<h1>Appointment List</h1>
+
+@if (Context.Session.GetString("Role") == "Doctor")
+{
+    <p>
+        <a asp-controller="Doctor" asp-action="Index" class="btn btn-secondary">Back to Doctor Page</a>
+    </p>
+}
+else if (Context.Session.GetString("Role") == "Patient")
+{
+    <p>
+        <a asp-controller="Patient" asp-action="Index" class="btn btn-secondary">Back to Patient Page</a>
+    </p>
+}
+else if (Context.Session.GetString("Role") == "Admin")
+{
+    <p>
+        <a asp-controller="Report" asp-action="Index" class="btn btn-secondary">Back to Admin Dashboard</a>
+    </p>
+}
+
+@if (Context.Session.GetString("Role") == "Patient")
+{
+    <p>
+        <a asp-action="Create">Book Appointment</a>
+    </p>
+}
+else if (Context.Session.GetString("Role") == "Admin")
+{
+    <p>
+        <a asp-action="Create">Create New</a>
+    </p>
+}
+
+@if (TempData["Msg"] != null)
+{
+    <div class="alert @TempData["Class"]">
+        @TempData["Msg"]
+    </div>
+}
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>DoctorId</th>
+            <th>PatientId</th>
+            <th>AppointmentDate</th>
+            <th>Status</th>
+            <th>ProblemDescription</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.DoctorId</td>
+                <td>@item.PatientId</td>
+                <td>@item.AppointmentDate.ToString("dd-MMM-yyyy")</td>
+                <td>@item.Status</td>
+                <td>@item.ProblemDescription</td>
+
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.Id">Details</a>
+
+                    @if (Context.Session.GetString("Role") == "Admin")
+                    {
+                        <span>|</span>
+                        <a asp-action="Edit" asp-route-id="@item.Id">Edit</a>
+                        <span>|</span>
+                        <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                    }
+
+                    @if ((Context.Session.GetString("Role") == "Doctor" || Context.Session.GetString("Role") == "Admin") && item.Status == "Pending")
+                    {
+                        <span>|</span>
+                        <a asp-action="ChangeStatus" asp-route-id="@item.Id" asp-route-status="Approved">Approve</a>
+                        <span>|</span>
+                        <a asp-action="ChangeStatus" asp-route-id="@item.Id" asp-route-status="Cancelled">Cancel</a>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

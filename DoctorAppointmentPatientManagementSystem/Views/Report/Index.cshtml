@@ -1,0 +1,45 @@
+﻿@model BLL.DTOs.DashboardReportDTO
+
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<h1>Dashboard Summary</h1>
+
+<table class="table">
+    <tr>
+        <th>Total Doctors</th>
+        <td>@Model.TotalDoctors</td>
+    </tr>
+    <tr>
+        <th>Total Patients</th>
+        <td>@Model.TotalPatients</td>
+    </tr>
+    <tr>
+        <th>Total Appointments</th>
+        <td>@Model.TotalAppointments</td>
+    </tr>
+    <tr>
+        <th>Total Prescriptions</th>
+        <td>@Model.TotalPrescriptions</td>
+    </tr>
+    <tr>
+        <th>Pending Appointments</th>
+        <td>@Model.PendingAppointments</td>
+    </tr>
+    <tr>
+        <th>Approved Appointments</th>
+        <td>@Model.ApprovedAppointments</td>
+    </tr>
+    
+    <tr>
+        <th>Cancelled Appointments</th>
+        <td>@Model.CancelledAppointments</td>
+    </tr>
+</table>
+
+<p>
+   
+    <a asp-action="DoctorAppointments">Doctor Appointments</a> |
+    <a asp-action="PatientHistory">Patient History</a>
+</p>

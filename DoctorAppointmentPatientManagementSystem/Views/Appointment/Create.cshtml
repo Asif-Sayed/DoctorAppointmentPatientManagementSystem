@@ -1,0 +1,179 @@
+﻿@model BLL.DTOs.AppointmentDTO
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Book Appointment</h1>
+
+<h4>AppointmentDTO</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            @if (TempData["Msg"] != null)
+            {
+                <div class="alert @TempData["Class"]">
+                    @TempData["Msg"]
+                </div>
+            }
+
+            <div class="form-group">
+                <label>Specialization</label>
+                <select id="specialization" class="form-control">
+                    <option value="">--Select Specialization--</option>
+
+                    @foreach (var item in ViewBag.Specializations)
+                    {
+                        <option value="@item">@item</option>
+                    }
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="DoctorId" class="control-label"></label>
+                <select asp-for="DoctorId" id="doctorId" class="form-control">
+                    <option value="">--Select Doctor--</option>
+
+                    @foreach (var item in ViewBag.Doctors)
+                    {
+                        <option value="@item.Id"
+                                data-specialization="@item.Specialization"
+                                data-days="@item.AvailableDays">
+                            @item.Name
+                        </option>
+                    }
+                </select>
+                <span asp-validation-for="DoctorId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label>Doctor Available Days</label>
+                <input type="text" id="availableDays" class="form-control" readonly />
+            </div>
+
+            @if (Context.Session.GetString("Role") == "Patient")
+            {
+                <input type="hidden" asp-for="PatientId" value="@Context.Session.GetString("UserId")" />
+            }
+            else
+            {
+                <div class="form-group">
+                    <label asp-for="PatientId" class="control-label"></label>
+                    <select asp-for="PatientId" class="form-control">
+                        <option disabled selected>--Select Patient--</option>
+
+                        @foreach (var item in ViewBag.Patients)
+                        {
+                            <option value="@item.Id">@item.Name</option>
+                        }
+                    </select>
+                    <span asp-validation-for="PatientId" class="text-danger"></span>
+                </div>
+            }
+
+            <div class="form-group">
+                <label asp-for="AppointmentDate" class="control-label"></label>
+                <input asp-for="AppointmentDate" type="date" class="form-control" />
+                <span asp-validation-for="AppointmentDate" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="ProblemDescription" class="control-label"></label>
+                <input asp-for="ProblemDescription" class="form-control" />
+                <span asp-validation-for="ProblemDescription" class="text-danger"></span>
+            </div>
+
+            <input type="hidden" asp-for="Status" value="Pending" />
+
+            <div class="form-group">
+                <input type="submit" value="Book Appointment" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+
+    <script>
+        const specializationDropdown = document.getElementById("specialization");
+        const doctorDropdown = document.getElementById("doctorId");
+        const availableDays = document.getElementById("availableDays");
+
+        const allDoctors = Array.from(doctorDropdown.options).map(option => option.cloneNode(true));
+
+        function loadDoctorsBySpecialization(selectedSpecialization) {
+            doctorDropdown.innerHTML = "";
+            doctorDropdown.appendChild(allDoctors[0].cloneNode(true));
+
+            allDoctors.slice(1).forEach(option => {
+                if (option.getAttribute("data-specialization") === selectedSpecialization) {
+                    doctorDropdown.appendChild(option.cloneNode(true));
+                }
+            });
+        }
+
+        function showAvailableDays() {
+            const selectedOption = doctorDropdown.options[doctorDropdown.selectedIndex];
+
+            if (selectedOption) {
+                const days = selectedOption.getAttribute("data-days");
+
+                if (days) {
+                    availableDays.value = days;
+                }
+                else {
+                    availableDays.value = "";
+                }
+            }
+        }
+
+        specializationDropdown.addEventListener("change", function () {
+            const selectedSpecialization = this.value;
+
+            loadDoctorsBySpecialization(selectedSpecialization);
+
+            availableDays.value = "";
+        });
+
+        doctorDropdown.addEventListener("change", function () {
+            showAvailableDays();
+        });
+
+        window.addEventListener("load", function () {
+            const selectedDoctorId = doctorDropdown.value;
+
+            if (selectedDoctorId && selectedDoctorId !== "0") {
+                let selectedDoctorOption = null;
+
+                allDoctors.slice(1).forEach(option => {
+                    if (option.value === selectedDoctorId) {
+                        selectedDoctorOption = option;
+                    }
+                });
+
+                if (selectedDoctorOption != null) {
+                    const selectedSpecialization = selectedDoctorOption.getAttribute("data-specialization");
+
+                    specializationDropdown.value = selectedSpecialization;
+
+                    loadDoctorsBySpecialization(selectedSpecialization);
+
+                    doctorDropdown.value = selectedDoctorId;
+
+                    showAvailableDays();
+                }
+            }
+        });
+    </script>
+}

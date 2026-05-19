@@ -1,0 +1,27 @@
+﻿@model BLL.DTOs.PrescriptionDTO
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Prescription Details</h1>
+
+<div>
+    <h4>PrescriptionDTO</h4>
+    <hr />
+
+    <dl class="row">
+        <dt class="col-sm-2">AppointmentId</dt>
+        <dd class="col-sm-10">@Model.AppointmentId</dd>
+
+        <dt class="col-sm-2">MedicineDetails</dt>
+        <dd class="col-sm-10">@Model.MedicineDetails</dd>
+
+        <dt class="col-sm-2">Advice</dt>
+        <dd class="col-sm-10">@Model.Advice</dd>
+    </dl>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
